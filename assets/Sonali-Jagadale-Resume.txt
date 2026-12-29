@@ -14,7 +14,7 @@ Python, Java, SQL, HTML, CSS, Machine Learning, Deep Learning, Data Analysis, Gi
 
 EDUCATION
 Diploma in Computer Science & Engineering
-Diploma Program | 2024-2027
+Government Polytechnic Sadalga | 2024-2027
 
 SELECTED PROJECTS
 - Retail Store Revenue Prediction
