@@ -1,0 +1,23 @@
+SONALI JAGADALE
+Python Developer & Machine Learning Engineer
+
+Email: sonali.jagadale@example.com
+LinkedIn: linkedin.com/in/sonalijagadale
+GitHub: github.com/sonalijagadale
+Location: Bengaluru, India
+
+PROFESSIONAL SUMMARY
+Python and machine learning developer focused on building practical data-driven applications. Experienced with model development, data analysis, SQL, Flask, and responsive web interfaces.
+
+CORE SKILLS
+Python, Java, SQL, HTML, CSS, Machine Learning, Deep Learning, Data Analysis, Git & GitHub
+
+EDUCATION
+Diploma in Computer Science & Engineering
+Diploma Program | 2024-2027
+
+SELECTED PROJECTS
+- Retail Store Revenue Prediction
+- Human Activity Recognition Using Random Forest
+- Energy Efficiency Prediction
+- Skin Cancer Detection
