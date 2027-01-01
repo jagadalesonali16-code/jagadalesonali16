@@ -1,0 +1,17 @@
+.certificates-section { background: var(--green); color: var(--white); }
+.certificates-section .eyebrow { color: var(--lime); }
+.certificates-section .section-heading h2 span { color: var(--lime); }
+.certificates-section .heading-note { color: rgb(255 255 255 / 67%); }
+.certificate-empty { position: relative; min-height: 180px; display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 24px; padding: 29px 34px; border: 1px solid rgb(255 255 255 / 24%); }
+.certificate-stamp { width: 55px; height: 55px; display: grid; place-items: center; border: 1px solid rgb(216 225 108 / 65%); border-radius: 50%; color: var(--lime); font-size: 27px; }
+.empty-label { margin: 0 0 3px; color: var(--lime); font-size: 8px; font-weight: 700; letter-spacing: .15em; }
+.certificate-empty h3 { margin: 0; font-family: var(--serif); font-size: 26px; font-weight: 400; letter-spacing: -.03em; }
+.certificate-empty div > p:last-child { margin: 4px 0 0; color: rgb(255 255 255 / 68%); font-size: 11px; }
+.empty-number { align-self: start; color: rgb(255 255 255 / 48%); font-family: var(--serif); font-size: 16px; }
+
+@media (max-width: 600px) {
+  .certificate-empty { grid-template-columns: 45px 1fr; gap: 16px; padding: 23px 18px; }
+  .certificate-stamp { width: 43px; height: 43px; font-size: 22px; }
+  .certificate-empty h3 { font-size: 23px; }
+  .empty-number { position: absolute; top: 15px; right: 15px; }
+}

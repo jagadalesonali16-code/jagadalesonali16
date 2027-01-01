@@ -1,100 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
-  <img src="assets/readme/hero-dark.svg" alt="Sonali Jagadale, AI Developer and Machine Learning Engineer" width="1200">
-</picture>
+# Sonali Jagadale — Portfolio
 
-**AI Developer and ML Engineer**  
-I turn complex data into practical digital solutions through clean, thoughtful software and machine learning work.
+A responsive, single-page portfolio for Sonali Jagadale, a Senior Frontend Developer and UI/UX Designer.
 
-[GitHub](https://github.com/jagadalesonali16-code) · [LinkedIn](https://www.linkedin.com/in/sonalijagadale) · [Email](mailto:sonali.jagadale@example.com)
+## Run locally
 
-## Featured projects
+1. Open a terminal in this folder.
+2. Start a local web server:
 
-### Retail Store Revenue Prediction
+   ```powershell
+   py -m http.server 8000
+   ```
 
-<a href="https://github.com/search?q=retail+store+revenue+prediction">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-retail-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-retail-light.svg">
-    <img src="assets/readme/project-retail-dark.svg" alt="Retail Store Revenue Prediction project card showing a Python and SQL revenue forecast" width="600">
-  </picture>
-</a>
+   If `py` is unavailable, use `python -m http.server 8000`.
+3. Visit [http://localhost:8000](http://localhost:8000) in a browser.
+4. Stop the server with `Ctrl+C`.
 
-A forecasting model that identifies revenue patterns and supports inventory and sales decisions.  
-**Python · Scikit-learn · SQL**
+## Project structure
 
-### Human Activity Recognition
+```text
+index.html
+styles.css
+script.js
+assets/
+  Sonali-Jagadale-Resume.txt
+  sonali-profile.jpg
+sections/
+  home/styles.css
+  about/styles.css
+  certificates/styles.css
+  projects/styles.css
+  contact/styles.css
+```
 
-<a href="https://github.com/search?q=human+activity+recognition+random+forest">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-activity-light.svg">
-    <img src="assets/readme/project-activity-dark.svg" alt="Human Activity Recognition project card showing Random Forest motion classification" width="600">
-  </picture>
-</a>
-
-Random Forest classification of accelerometer data to recognize everyday movement patterns.  
-**Python · Random Forest · Pandas**
-
-### Energy Efficiency Prediction
-
-<a href="https://github.com/search?q=energy+efficiency+prediction">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-energy-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-energy-light.svg">
-    <img src="assets/readme/project-energy-dark.svg" alt="Energy Efficiency Prediction project card showing building load analysis" width="600">
-  </picture>
-</a>
-
-Predictive analysis of building heating and cooling loads from structural features.  
-**Flask · Machine Learning · Data Visualization**
-
-### Skin Cancer Detection
-
-<a href="https://github.com/search?q=skin+cancer+detection+cnn">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-skin-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-skin-light.svg">
-    <img src="assets/readme/project-skin-dark.svg" alt="Skin Cancer Detection project card showing a CNN image classification system" width="600">
-  </picture>
-</a>
-
-A deep-learning image classifier designed to assist in identifying potentially malignant lesions.  
-**Python · CNN · TensorFlow**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
-  <img src="assets/readme/divider-dark.svg" alt="Orbital section divider" width="1200">
-</picture>
-
-## Technical system
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/stack-light.svg">
-  <img src="assets/readme/stack-dark.svg" alt="Sonali's technical skills arranged as an orbital system: Python, Java, SQL, HTML, CSS, machine learning, deep learning, data analysis, and Git" width="1200">
-</picture>
-
-## Education
-
-**Diploma in Computer Science and Engineering**  
-Government Polytechnic Sadalga · 2024–2027 · Currently studying
-
-## About
-
-I am an emerging software and data professional who enjoys transforming ideas into reliable applications. My work spans Python development, machine learning, data analysis, and responsive web experiences. My goal is to become a software engineer who solves meaningful problems through clear, inclusive, and maintainable technology.
-
-## Contact
-
-- **Email:** [sonali.jagadale@example.com](mailto:sonali.jagadale@example.com)
-- **GitHub:** [jagadalesonali16-code](https://github.com/jagadalesonali16-code)
-- **LinkedIn:** [sonalijagadale](https://www.linkedin.com/in/sonalijagadale)
-- **Location:** Bengaluru, India
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
-  <img src="assets/readme/footer-dark.svg" alt="Sonali Jagadale profile footer" width="1200">
-</picture>
+The page uses native HTML, CSS, and JavaScript without a build step or third-party libraries. Each section's styles are kept in its own folder; shared layout, navigation, and interaction styles live at the project root.

@@ -1,23 +1,23 @@
 SONALI JAGADALE
-Python Developer & Machine Learning Engineer
+Senior Frontend Developer & UI/UX Designer
+1+ years of hands-on experience
 
-Email: sonali.jagadale@example.com
-LinkedIn: linkedin.com/in/sonalijagadale
-GitHub: github.com/sonalijagadale
-Location: Bengaluru, India
+GitHub: https://github.com/jagadalesonali16-code
+LinkedIn: https://www.linkedin.com/in/sonalijagadale
 
-PROFESSIONAL SUMMARY
-Python and machine learning developer focused on building practical data-driven applications. Experienced with model development, data analysis, SQL, Flask, and responsive web interfaces.
-
-CORE SKILLS
-Python, Java, SQL, HTML, CSS, Machine Learning, Deep Learning, Data Analysis, Git & GitHub
+PROFILE
+Frontend developer and UI/UX designer focused on creating intuitive, responsive digital experiences. Comfortable taking ideas from early interface concepts through implementation with semantic HTML, modern CSS, and JavaScript. Value accessibility, clear visual hierarchy, and maintainable code.
 
 EDUCATION
 Diploma in Computer Science & Engineering
-Government Polytechnic Sadalga | 2024-2027
+Government Polytechnic Sadalga | 2024–2027 | Currently studying
+
+SKILLS
+HTML5, CSS3, JavaScript, Responsive Web Design, UI/UX Design, Accessibility, Git & GitHub
 
 SELECTED PROJECTS
+- Personal Portfolio — responsive website built with HTML, CSS, and JavaScript
 - Retail Store Revenue Prediction
-- Human Activity Recognition Using Random Forest
+- Human Activity Recognition
 - Energy Efficiency Prediction
 - Skin Cancer Detection
